@@ -1,0 +1,19 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Stylized 'S' Path -->
+    <path
+        android:fillColor="#007FFF"
+        android:pathData="M35,30 C35,20 73,20 73,35 C73,45 35,45 35,60 C35,75 73,75 73,65"
+        android:strokeWidth="8"
+        android:strokeColor="#00D4FF"
+        android:strokeLineCap="round" />
+    <!-- Shield Path -->
+    <path
+        android:fillColor="#121212"
+        android:pathData="M54,65 L44,70 L44,80 C44,88 54,92 54,92 C54,92 64,88 64,80 L64,70 Z"
+        android:strokeWidth="2"
+        android:strokeColor="#007FFF" />
+</vector>

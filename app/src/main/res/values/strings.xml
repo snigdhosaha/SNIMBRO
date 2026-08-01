@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">SNIMBRO</string>
+    <string name="search_hint">Search or type URL</string>
+    <string name="desc_destroy">One-Tap Destroy</string>
+    <string name="msg_download_disabled">Downloading is disabled for security</string>
+    <string name="msg_upload_disabled">Uploading is disabled for security</string>
+    <string name="msg_destroyed">Session Destroyed Securely</string>
+    <string name="brand_name">SNIMBRO</string>
+    <string name="brand_subtitle">SECURE &amp; LIGHTWEIGHT</string>
+</resources>
