@@ -3,10 +3,6 @@
 # 🛡️ SNIMBRO
 ### Next-Generation Sandboxed & Ephemeral Android Browser
 
-[![Platform](https://shields.io)](https://android.com)
-[![Language](https://shields.io)](https://kotlinlang.org)
-[![Build](https://shields.io)](https://gradle.org)
-[![Privacy](https://shields.io)](#)
 
 *An ultra-secure, ephemeral, and lightweight Android web browser engineered with Kotlin—featuring hardware-isolated sandboxing, native ad-blocking, zero data persistence, and a minimalist centered search interface powered by Bing.*
 
